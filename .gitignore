@@ -1,0 +1,4 @@
+/.bundle/
+/pkg/
+/build/
+*.gem

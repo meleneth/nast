@@ -1,0 +1,5 @@
+.git
+.bundle
+build
+pkg
+*.gem
